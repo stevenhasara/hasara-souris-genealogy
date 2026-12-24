@@ -1,0 +1,45 @@
+[
+  {
+    "id": "art-kerwin-butler",
+    "filename": "kerwin_butler_upl36382.webp",
+    "title": "Navigator Kerwin O. Butler (April 1943) — Crewmate on B-17G #42-37728",
+    "source": "American Air Museum in Britain (Object Number UPL 36382)",
+    "source_url": "https://www.americanairmuseum.com/archive/aircraft/42-37728"
+  },
+  {
+    "id": "art-macr-1045-cover",
+    "filename": "macr_1045/macr_1045_p01.jpg",
+    "title": "Missing Air Crew Report #1045 — Official NARA M1380 Cover Sheet (NAID 90900598)",
+    "source": "National Archives and Records Administration (RG 92, M1380 Sheet 00346, Row 1, Col 13)",
+    "source_url": "https://catalog.archives.gov/id/90900598",
+    "notes": "Declassified cover sheet showing '1045' and archival marking '5/30/21-6 / A54-233 / 6' (6 pages total; textual pages held at NARA College Park)."
+  },
+  {
+    "id": "art-379bga-1203",
+    "filename": "379th_bga/looking4_search_1203_steve_p_souris.htm",
+    "title": "379th BGA Looking4 Search No. 1203 — Paulette Souris Henry's inquiry and the Association's reply listing Steve's 8 missions and crew",
+    "source": "379th Bomb Group Association",
+    "source_url": "http://www.379thbga.org/Looking4%201210-1201%20p21.htm"
+  },
+  {
+    "id": "art-379-schweinfurt",
+    "filename": "379th_photos/commons_379th_triangle_k_schweinfurt_1943-08-17.jpg",
+    "title": "REPRESENTATIVE: 379th Bomb Group B-17s ('Triangle K') on the Schweinfurt mission, Aug 17, 1943 — not identified as Steve's aircraft",
+    "source": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:B-17s_during_the_Schweinfurt_mission.jpg"
+  },
+  {
+    "id": "art-379-kimbolton",
+    "filename": "379th_photos/commons_379th_b17g_kimbolton.jpg",
+    "title": "REPRESENTATIVE: 379th BG B-17G at Kimbolton, 1944/45, Triangle K, code WA (524th BS) — later period, different squadron",
+    "source": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:379th_Bomb_Group,_B17_1.jpg"
+  },
+  {
+    "id": "art-379-insignia",
+    "filename": "379th_photos/aam_379th_insignia.webp",
+    "title": "379th Bomb Group insignia (unit patch, not aircraft art), FRE 5122",
+    "source": "American Air Museum, Roger Freeman Collection",
+    "source_url": "https://www.americanairmuseum.com/archive/unit/379th-bomb-group"
+  }
+]

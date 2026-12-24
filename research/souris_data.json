@@ -1,0 +1,895 @@
+{
+  "family_line": "Souris (and Spaliaras)",
+  "generated_at": "2026-12-23",
+  "people": [
+    {
+      "id": "peter-e-souris",
+      "name": "Peter E. Souris",
+      "also_known_as": [
+        "Pete E. Souris"
+      ],
+      "gender": "M",
+      "birth_date": "c. 1880-1881",
+      "birth_place_id": "greece-unknown",
+      "death_date": "1956-08-26",
+      "death_place_id": "gary-in",
+      "age_at_death": 75,
+      "occupation": "Co-owner, Souris & Marsillos pool hall (1918–19); candy shop owner (family tradition)",
+      "confidence": "confirmed",
+      "notes": "Resided at 1336 Jefferson St. (1918–19) and 1210 W. 5th Ave. (by 1956), Gary, IN. Lifetime member of Sts. Constantine & Helen Greek Orthodox Church."
+    },
+    {
+      "id": "persephone-souris",
+      "name": "Persephone Souris",
+      "also_known_as": [
+        "Pershephone Souris"
+      ],
+      "gender": "F",
+      "birth_date": "c. 1890-1891",
+      "birth_place_id": "greece-unknown",
+      "death_date": "1969-03-21",
+      "death_place_id": "gary-in",
+      "age_at_death": 78,
+      "confidence": "confirmed",
+      "notes": "Resided at 1336 Jefferson St. (1918–19) and 1210 W. 5th Ave., Gary, IN."
+    },
+    {
+      "id": "george-spaliaras",
+      "name": "George Spaliaras",
+      "gender": "M",
+      "birth_date": "c. 1893-1894",
+      "birth_place_id": "lusika-patras-greece",
+      "death_date": "1964-04-22",
+      "death_place_id": "gary-in",
+      "age_at_death": 70,
+      "occupation": "American Bridge Co. (retired); musician in Gary's 1st Local Greek Band",
+      "confidence": "confirmed",
+      "notes": "Born in Lusika (Lousika), Patras, Greece; arrived in Gary, IN in 1921. Resided at 1057 Jackson St. (1939) and 452 Fillmore St. (1964)."
+    },
+    {
+      "id": "sirmo-selberis-spaliaras",
+      "name": "Sirmo Selberis Spaliaras",
+      "maiden_name": "Selberis",
+      "gender": "F",
+      "birth_date": null,
+      "birth_place_id": "lusika-patras-greece",
+      "death_date": "1971-03-29",
+      "death_place_id": "gary-in",
+      "confidence": "confirmed",
+      "notes": "Born in Lusika (Lousika), Patras, Greece; arrived in Gary, IN in 1921. Charter member & past treasurer of World War II Mothers Unit 109; lifetime member of Philoptochos."
+    },
+    {
+      "id": "steve-p-souris",
+      "name": "Steve P. Souris",
+      "also_known_as": [
+        "Lt. Steve P. Souris",
+        "2nd Lt. Steve T. Souris"
+      ],
+      "gender": "M",
+      "birth_date": "1918-02-16",
+      "birth_place_id": "gary-in",
+      "death_date": "2010-04-29",
+      "death_place_id": "bradenton-fl",
+      "burial_place_id": "florida-national-cemetery-bushnell-fl",
+      "age_at_death": 92,
+      "military": {
+        "branch": "United States Army Air Forces (USAAF)",
+        "rank": "Second Lieutenant (2nd Lt.)",
+        "asn": "0-738592",
+        "role": "Bombardier",
+        "unit": "525th Bomb Squadron, 379th Bomb Group (Heavy), 8th Air Force",
+        "base": "RAF Kimbolton (Station 117), England",
+        "aircraft": "B-17G-10-DL #42-37728 (FR-G)",
+        "macr": "1045",
+        "shot_down_date": "1943-10-09",
+        "mission_target": "Anklam, Germany (379th BG Mission #36)",
+        "crash_location": "Near Odense, Denmark",
+        "pow_camp": "Stalag Luft III (daughter recalls Center Compound, 'I believe'); last known camp Stalag VII-A Moosburg (379th BGA). Nuremberg also recalled by daughter.",
+        "pow_dates": "1943-10-09 to 1945-05",
+        "awards": [
+          "Prisoner of War Medal"
+        ],
+        "missions": "8 combat missions with the 525th BS, 379th BG missions 29–36, Sept 9 – Oct 9, 1943 (379th BGA)",
+        "aircraft_markings": "FR-G; group tail marking Triangle K. No nickname recorded."
+      },
+      "occupation": "Co-owner, Souris Bros Gulf Service Station (3651 W. 4th Ave., Gary, IN); Pro Welterweight Boxer (1936–1940)",
+      "confidence": "confirmed",
+      "notes": "3-time Golden Gloves champ; pro boxing record 7W-2L-1D (4 KOs). Known for 7 daring POW escape attempts. Moved to Florida in 1989 (Perico Bay Club, Bradenton from 1991). Daughter Paulette's 2004 email gives birth date 2/16/1917; obituaries say Feb 16, 1918."
+    },
+    {
+      "id": "goldie-spaliaras-souris",
+      "name": "Goldie Spaliaras Souris",
+      "maiden_name": "Spaliaras",
+      "gender": "F",
+      "birth_date": "c. 1924-1925",
+      "birth_place_id": "gary-in",
+      "death_date": "1970-06-01",
+      "death_place_id": "gary-in",
+      "age_at_death": 45,
+      "confidence": "confirmed",
+      "notes": "Daughter of George & Sirmo (Selberis) Spaliaras; married Steve P. Souris in Gary, IN."
+    },
+    {
+      "id": "sophie-souris-kambesis",
+      "name": "Sophie Souris Kambesis",
+      "also_known_as": [
+        "Sophie Kambis",
+        "Sophie Cambis"
+      ],
+      "gender": "F",
+      "death_date": "before 2010",
+      "confidence": "confirmed",
+      "notes": "Photographed ~1924 in Sts. Constantine & Helen Greek School class with siblings Steve and Mary."
+    },
+    {
+      "id": "mary-souris-turpa",
+      "name": "Mary Souris Turpa",
+      "gender": "F",
+      "death_date": "before 2010",
+      "confidence": "confirmed",
+      "notes": "Photographed ~1924 in Sts. Constantine & Helen Greek School class with siblings Steve and Sophie."
+    },
+    {
+      "id": "irene-k-souris-turpa",
+      "name": "Irene K. Souris Turpa",
+      "gender": "F",
+      "birth_date": "1920-12-05",
+      "birth_place_id": "gary-in",
+      "death_date": "2017-02-17",
+      "death_place_id": "valparaiso-in",
+      "age_at_death": 96,
+      "confidence": "confirmed",
+      "notes": "Horace Mann High School Class of 1938. Married George Turpa on June 16, 1946."
+    },
+    {
+      "id": "manuel-p-souris",
+      "name": "Manuel P. Souris",
+      "gender": "M",
+      "birth_date": "1924-05-21",
+      "birth_place_id": "gary-in",
+      "death_date": "2013-09-03",
+      "death_place_id": "hobart-in",
+      "age_at_death": 89,
+      "confidence": "confirmed",
+      "notes": "Attended Horace Mann HS; WWII U.S. Army veteran (enlisted at 17). Resided at 1210 W. 5th Ave. and later 2138 W. 49th Pl., Gary, and Hobart, IN."
+    },
+    {
+      "id": "celeste-souris-hasara",
+      "name": "Celeste Souris Hasara",
+      "maiden_name": "Souris",
+      "gender": "F",
+      "confidence": "confirmed",
+      "notes": "Daughter of Steve & Goldie Souris; married Lawrence 'Larry' Hasara; mother of Kristen, Trisha, and Steven Hasara."
+    },
+    {
+      "id": "paulette-souris-horrigan",
+      "name": "Paulette Souris Horrigan",
+      "maiden_name": "Souris",
+      "gender": "F",
+      "confidence": "confirmed",
+      "notes": "Daughter of Steve & Goldie Souris; married Patrick Horrigan."
+    },
+    {
+      "id": "peter-souris-jr",
+      "name": "Peter Souris",
+      "gender": "M",
+      "confidence": "confirmed",
+      "notes": "Son of Steve & Goldie Souris; married Lisa."
+    }
+  ],
+  "relationships": [
+    {
+      "type": "spouse",
+      "from": "peter-e-souris",
+      "to": "persephone-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "peter-e-souris",
+      "to": "steve-p-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "persephone-souris",
+      "to": "steve-p-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "peter-e-souris",
+      "to": "sophie-souris-kambesis",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "persephone-souris",
+      "to": "sophie-souris-kambesis",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "peter-e-souris",
+      "to": "mary-souris-turpa",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "persephone-souris",
+      "to": "mary-souris-turpa",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "peter-e-souris",
+      "to": "irene-k-souris-turpa",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "persephone-souris",
+      "to": "irene-k-souris-turpa",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "peter-e-souris",
+      "to": "manuel-p-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "persephone-souris",
+      "to": "manuel-p-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "spouse",
+      "from": "george-spaliaras",
+      "to": "sirmo-selberis-spaliaras",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "george-spaliaras",
+      "to": "goldie-spaliaras-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "sirmo-selberis-spaliaras",
+      "to": "goldie-spaliaras-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "spouse",
+      "from": "steve-p-souris",
+      "to": "goldie-spaliaras-souris",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-p-souris",
+      "to": "celeste-souris-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "goldie-spaliaras-souris",
+      "to": "celeste-souris-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-p-souris",
+      "to": "paulette-souris-horrigan",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "goldie-spaliaras-souris",
+      "to": "paulette-souris-horrigan",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-p-souris",
+      "to": "peter-souris-jr",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "goldie-spaliaras-souris",
+      "to": "peter-souris-jr",
+      "confidence": "confirmed"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-steve-birth",
+      "date": "1918-02-16",
+      "title": "Birth of Steve P. Souris",
+      "people": [
+        "steve-p-souris",
+        "peter-e-souris",
+        "persephone-souris"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-1918-dir",
+      "date": "1918",
+      "title": "Souris & Marsillos Pool Hall (33 W. 7th Ave.) & 1336 Jefferson St. Home",
+      "people": [
+        "peter-e-souris",
+        "persephone-souris"
+      ],
+      "place_id": "gary-in",
+      "category": "business",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-spaliaras-arrival",
+      "date": "1921",
+      "title": "George & Sirmo Spaliaras Arrive in Gary from Lusika, Greece",
+      "people": [
+        "george-spaliaras",
+        "sirmo-selberis-spaliaras"
+      ],
+      "place_id": "gary-in",
+      "category": "migration",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-greek-school-1924",
+      "date": "1924",
+      "title": "Sts. Constantine & Helen Greek School Class Photo",
+      "people": [
+        "steve-p-souris",
+        "sophie-souris-kambesis",
+        "mary-souris-turpa"
+      ],
+      "place_id": "gary-in",
+      "category": "community",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-boxing-debut",
+      "date": "1936-11-30",
+      "title": "Steve Souris Pro Boxing Debut (TKO Win)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "chicago-il",
+      "category": "sports",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-wings-1942",
+      "date": "1942",
+      "title": "Steve Souris Earns USAAF Bombardier Wings",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "gary-in",
+      "category": "military",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-42-37728-assigned",
+      "date": "1943-10-03",
+      "title": "B-17G #42-37728 (FR-G) Assigned to 525th BS / 379th BG",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-shot-down-anklam",
+      "date": "1943-10-09",
+      "title": "B-17G #42-37728 Shot Down on Anklam Mission; Crashes Near Odense, Denmark (MACR 1045)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "odense-denmark",
+      "category": "military",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-pow-stalag-luft-3",
+      "date": "1943-10",
+      "end_date": "1945-05",
+      "title": "POW Captivity at Stalag Luft III (Sagan) & Evacuation to Nuremberg-Langwasser",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "stalag-luft-3-sagan",
+      "category": "military",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-peter-death",
+      "date": "1956-08-26",
+      "title": "Death of Peter E. Souris (age 75)",
+      "people": [
+        "peter-e-souris"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-gulf-station",
+      "date": "1958",
+      "end_date": "1965",
+      "title": "Souris Bros Gulf Service Station (3651 W. 4th Ave.)",
+      "people": [
+        "steve-p-souris",
+        "manuel-p-souris"
+      ],
+      "place_id": "gary-in",
+      "category": "business",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-persephone-death",
+      "date": "1969-03-21",
+      "title": "Death of Persephone Souris (age 78)",
+      "people": [
+        "persephone-souris"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-goldie-death",
+      "date": "1970-06-01",
+      "title": "Death of Goldie (Spaliaras) Souris (age 45)",
+      "people": [
+        "goldie-spaliaras-souris",
+        "steve-p-souris"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-move-florida",
+      "date": "1989",
+      "title": "Steve Souris Moves to Florida (Perico Bay Club, Bradenton from 1991)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "bradenton-fl",
+      "category": "residence",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-steve-death",
+      "date": "2010-04-29",
+      "title": "Death of Lt. Steve P. Souris (age 92); Military Burial at Florida National Cemetery",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "florida-national-cemetery-bushnell-fl",
+      "category": "vital",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-long-march-1945",
+      "date": "1945-01-27",
+      "title": "Stalag Luft III 'Long March' Evacuation (South Compound departs 9:20 PM in sub-zero blizzard to Nuremberg-Langwasser)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "nuremberg-langwasser",
+      "category": "military",
+      "confidence": "confirmed"
+    },
+    {
+      "id": "evt-mission-29",
+      "date": "1943-09-09",
+      "title": "Steve Souris: 379th mission 29 — Vitry-en-Artois, France (airdrome)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-379bga-1203",
+        "src-379bga-missions"
+      ]
+    },
+    {
+      "id": "evt-mission-30",
+      "date": "1943-09-16",
+      "title": "Steve Souris: 379th mission 30 — Nantes, France (ball bearing plant)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-379bga-1203",
+        "src-379bga-missions"
+      ]
+    },
+    {
+      "id": "evt-mission-31",
+      "date": "1943-09-23",
+      "title": "Steve Souris: 379th mission 31 — Nantes/Rennes, France (shipping/airfield)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-379bga-1203",
+        "src-379bga-missions"
+      ]
+    },
+    {
+      "id": "evt-mission-32",
+      "date": "1943-09-27",
+      "title": "Steve Souris: 379th mission 32 — Emden, Germany (port area)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-379bga-1203",
+        "src-379bga-missions"
+      ]
+    },
+    {
+      "id": "evt-mission-33",
+      "date": "1943-10-02",
+      "title": "Steve Souris: 379th mission 33 — Emden, Germany (port area)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-379bga-1203",
+        "src-379bga-missions"
+      ]
+    },
+    {
+      "id": "evt-mission-34",
+      "date": "1943-10-04",
+      "title": "Steve Souris: 379th mission 34 — Frankfurt, Germany (rail transport/screw factory)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-379bga-1203",
+        "src-379bga-missions"
+      ]
+    },
+    {
+      "id": "evt-mission-35",
+      "date": "1943-10-08",
+      "title": "Steve Souris: 379th mission 35 — Bremen, Germany (U-boat pens)",
+      "people": [
+        "steve-p-souris"
+      ],
+      "place_id": "raf-kimbolton-uk",
+      "category": "military",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-379bga-1203",
+        "src-379bga-missions"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "gary-in",
+      "name": "Gary, Indiana, USA",
+      "lat": 41.5934,
+      "lng": -87.3464,
+      "notes": "1336 Jefferson St. (1918–19); 33 W. 7th Ave. (Souris & Marsillos); 1210 W. 5th Ave. (family home 1950s–68); 3651 W. 4th Ave. (Souris Bros Gulf Service Station)."
+    },
+    {
+      "id": "crown-point-in",
+      "name": "Crown Point, Indiana, USA",
+      "lat": 41.4169,
+      "lng": -87.3653,
+      "notes": "9413 Arthur St. (Fountain Ridge), Steve Souris residence (1970–1975+)."
+    },
+    {
+      "id": "merrillville-in",
+      "name": "Merrillville, Indiana, USA",
+      "lat": 41.4828,
+      "lng": -87.3328,
+      "notes": "Sts. Constantine & Helen Greek Orthodox Cathedral (relocated from Gary)."
+    },
+    {
+      "id": "hobart-in",
+      "name": "Hobart, Indiana, USA",
+      "lat": 41.5323,
+      "lng": -87.255,
+      "notes": "Later residence of Manuel P. Souris."
+    },
+    {
+      "id": "valparaiso-in",
+      "name": "Valparaiso, Indiana, USA",
+      "lat": 41.4731,
+      "lng": -87.0611,
+      "notes": "Death place of Irene K. (Souris) Turpa."
+    },
+    {
+      "id": "chicago-il",
+      "name": "Chicago, Illinois, USA",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "notes": "Marigold Gardens & White City Arena (Steve Souris pro boxing bouts 1936–1940)."
+    },
+    {
+      "id": "bradenton-fl",
+      "name": "Bradenton, Florida, USA",
+      "lat": 27.4989,
+      "lng": -82.5748,
+      "notes": "Perico Bay Club, Steve Souris retirement home (1991–2010)."
+    },
+    {
+      "id": "florida-national-cemetery-bushnell-fl",
+      "name": "Florida National Cemetery, Bushnell, Florida, USA",
+      "lat": 28.5906,
+      "lng": -82.1381,
+      "notes": "6502 SW 102nd Ave., Bushnell, FL — Steve P. Souris military burial (May 4, 2010)."
+    },
+    {
+      "id": "raf-kimbolton-uk",
+      "name": "RAF Kimbolton (Station 117), Cambridgeshire, England",
+      "lat": 52.3094,
+      "lng": -0.3919,
+      "notes": "WWII base of the 379th Bomb Group (Heavy) / 525th Bomb Squadron."
+    },
+    {
+      "id": "anklam-germany",
+      "name": "Anklam, Mecklenburg-Vorpommern, Germany",
+      "lat": 53.8569,
+      "lng": 13.6897,
+      "notes": "Target of 379th BG Mission #36 on October 9, 1943 (Arado aircraft plant)."
+    },
+    {
+      "id": "odense-denmark",
+      "name": "Odense, Funen, Denmark",
+      "lat": 55.4038,
+      "lng": 10.4024,
+      "notes": "Crash area of B-17G #42-37728 on October 9, 1943 (MACR 1045)."
+    },
+    {
+      "id": "stalag-luft-3-sagan",
+      "name": "Stalag Luft III, Sagan (Żagań), Poland",
+      "lat": 51.6003,
+      "lng": 15.3081,
+      "notes": "Luftwaffe POW camp where 2nd Lt. Steve Souris was held (Oct 1943 – Jan 1945)."
+    },
+    {
+      "id": "nuremberg-langwasser",
+      "name": "Stalag XIII-D, Nuremberg-Langwasser, Germany",
+      "lat": 49.4094,
+      "lng": 11.1353,
+      "notes": "Evacuation POW camp after the January 1945 Stalag Luft III Long March."
+    },
+    {
+      "id": "lusika-patras-greece",
+      "name": "Lousika (Lusika), Patras, Achaea, Greece",
+      "lat": 38.1167,
+      "lng": 21.5667,
+      "notes": "Ancestral birthplace of George Spaliaras and Sirmo (Selberis) Spaliaras."
+    },
+    {
+      "id": "greece-unknown",
+      "name": "Greece (exact village to be confirmed)",
+      "lat": 38.2466,
+      "lng": 21.7346,
+      "notes": "Probable origin of Peter E. and Persephone Souris."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-valor",
+      "title": "Military Times Hall of Valor / NARA WWII POW Database — 2nd Lt. Steve T. Souris (ASN 0-738592)",
+      "url": "https://valor.militarytimes.com/recipient/recipient-374868/"
+    },
+    {
+      "id": "src-aam",
+      "title": "American Air Museum in Britain — B-17G 42-37728 (379th BG / 525th BS)",
+      "url": "https://www.americanairmuseum.com/archive/aircraft/42-37728"
+    },
+    {
+      "id": "src-b17de",
+      "title": "B-17 Flying Fortress Master Log — 42-37728",
+      "url": "https://b17flyingfortress.de/en/b17/42-37728/"
+    },
+    {
+      "id": "src-macr",
+      "title": "Army Air Corps Museum — MACR 01045 (42-37728, 10/09/1943)",
+      "url": "https://www.armyaircorpsmuseum.org/missing-aircrew-reports/macr-01045-42-37728.cfm"
+    },
+    {
+      "id": "src-sol-zepek",
+      "title": "Sons of Liberty Museum (NARA POW) — Eugene M. Zepek (Stalag Luft 3)",
+      "url": "https://www.sonsoflibertymuseum.org/pows/zepek-eugene-z434320794.cfm"
+    },
+    {
+      "id": "src-sol-lash",
+      "title": "Sons of Liberty Museum (NARA POW) — James K. Lash (Stalag Luft 1)",
+      "url": "https://www.sonsoflibertymuseum.org/pows/lash-james-l499087972.cfm"
+    },
+    {
+      "id": "src-bradenton-obit",
+      "title": "Bradenton Herald Obituary — Lt. Steve P. Souris (May 1–2, 2010)",
+      "url": "https://www.legacy.com/us/obituaries/bradenton/name/steve-souris-obituary?id=9924750"
+    },
+    {
+      "id": "src-posttrib-obit",
+      "title": "Post-Tribune Obituary — Steve P. Souris (May 2, 2010)",
+      "url": "https://www.legacy.com/us/obituaries/post-tribune/name/steve-souris-obituary?id=23401957"
+    },
+    {
+      "id": "src-manuel-obit",
+      "title": "Post-Tribune Obituary — Manuel P. Souris (Sep 8, 2013)",
+      "url": "https://www.legacy.com/us/obituaries/post-tribune/name/manuel-souris-obituary?id=13709379"
+    },
+    {
+      "id": "src-irene-obit",
+      "title": "Horace Mann HS In Memory — Irene K. (Souris) Turpa (Feb 2017)",
+      "url": "https://www.alumniclass.com/horace-mann-high-school-horsemen-gary-in/in-memory-view/?p=88532"
+    },
+    {
+      "id": "src-lcpl-obits",
+      "title": "Lake County Public Library — Gary Post-Tribune Obituary Index",
+      "url": "http://engagedpatrons.org/database/LakeCountyObits/Brief.cfm?Browse=Sour&First=&Last=&City="
+    },
+    {
+      "id": "src-boxerlist",
+      "title": "Boxerlist / BoxRec (ID 157160) — Steve Souris Pro Boxing Record",
+      "url": "https://boxerlist.com/boxer/steve-souris/123210"
+    },
+    {
+      "id": "src-gary-1918",
+      "title": "Smith's Directory of Gary, Indiana, 1918–1919 (Vol. 3, p. 522)",
+      "url": "https://archive.org/details/gary-city-directory-19181919-volume-3-images"
+    },
+    {
+      "id": "src-gary-1958",
+      "title": "Calumet Region Telephone Directory, 1958 (Souris Bros Gulf Service Station)",
+      "url": "https://archive.org/details/calumet-district-directory-1958-images"
+    },
+    {
+      "id": "src-gary-1964",
+      "title": "Gary Directory, 1964–1965",
+      "url": "https://archive.org/details/gary-directory-19641965-images"
+    },
+    {
+      "id": "src-gary-1970",
+      "title": "Gary Directory, August 1970",
+      "url": "https://archive.org/details/gary-directory-august-1970-images"
+    },
+    {
+      "id": "src-church-1975",
+      "title": "The First Sixty-Two Years of Saints Constantine and Helen Greek Orthodox Church of Merrillville, Indiana, 1913–1975",
+      "url": "https://archive.org/details/saints-constantineand-helen-greek-orthodox-church-19131975-images"
+    },
+    {
+      "id": "src-nara-macr1045",
+      "title": "National Archives Catalog — Missing Air Crew Report number 1045 (NAID 90900598, M1380 Sheet 00346)",
+      "url": "https://catalog.archives.gov/id/90900598"
+    },
+    {
+      "id": "src-351st-anklam",
+      "title": "351st Bomb Group Briefing — Oct 9, 1943 Anklam Mission (Arado Aircraft Factory)",
+      "url": "http://www.351st.org/351stMissions/Mission047/Mission47.html"
+    },
+    {
+      "id": "src-303rd-anklam",
+      "title": "303rd Bomb Group (41st Combat Wing) & VIII Bomber Command Mission #113 Summary (Oct 9, 1943)",
+      "url": "https://www.303rdbg.com/today.php?date=2024-10-09%2005:56:40"
+    },
+    {
+      "id": "src-379th-history",
+      "title": "379th Bomb Group Association — Official Unit History (RAF Kimbolton)",
+      "url": "http://www.379thbga.org/history.htm"
+    },
+    {
+      "id": "src-mis-stalag3",
+      "title": "War Department Military Intelligence Service — Stalag Luft III Report (July 15, 1944)",
+      "url": "https://www.b24.net/powStalag3.htm"
+    },
+    {
+      "id": "src-long-march",
+      "title": "Stalag Luft III — The Long March Evacuation (January 27, 1945)",
+      "url": "https://stalagluft3.com/long-march/"
+    },
+    {
+      "id": "src-379bga-1203",
+      "title": "379th Bomb Group Association Looking4, Search No. 1203 — Steve P. Souris (Paulette Souris Henry inquiry, June 17, 2004; reply June 18, 2004)",
+      "url": "http://www.379thbga.org/Looking4%201210-1201%20p21.htm"
+    },
+    {
+      "id": "src-379bga-missions",
+      "title": "379th Bomb Group Association — Mission list",
+      "url": "http://www.379thbga.org/pdfs/missionreports.pdf"
+    },
+    {
+      "id": "src-satterlee",
+      "title": "379th Bombardment Group Missions (Satterlee)",
+      "url": "https://satterlee.us/missions.htm"
+    },
+    {
+      "id": "src-aam-379",
+      "title": "American Air Museum — 379th Bomb Group (squadron codes WA/FR/LF/FO)",
+      "url": "https://www.americanairmuseum.com/archive/unit/379th-bomb-group"
+    },
+    {
+      "id": "src-379-memorial",
+      "title": "379th Bomb Group Memorial — History (Triangle K)",
+      "url": "https://www.379th-memorial.org/history"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "art-kerwin-butler",
+      "filename": "kerwin_butler_upl36382.webp",
+      "title": "Navigator Kerwin O. Butler (April 1943) — Crewmate on B-17G #42-37728",
+      "source": "American Air Museum in Britain (Object Number UPL 36382)",
+      "source_url": "https://www.americanairmuseum.com/archive/aircraft/42-37728"
+    },
+    {
+      "id": "art-macr-1045-cover",
+      "filename": "macr_1045/macr_1045_p01.jpg",
+      "title": "Missing Air Crew Report #1045 — Official NARA M1380 Cover Sheet (NAID 90900598)",
+      "source": "National Archives and Records Administration (RG 92, M1380 Sheet 00346, Row 1, Col 13)",
+      "source_url": "https://catalog.archives.gov/id/90900598",
+      "notes": "Declassified cover sheet showing '1045' and archival marking '5/30/21-6 / A54-233 / 6' (6 pages total; textual pages held at NARA College Park)."
+    },
+    {
+      "id": "art-379bga-1203",
+      "filename": "379th_bga/looking4_search_1203_steve_p_souris.htm",
+      "title": "379th BGA Looking4 Search No. 1203 — Paulette Souris Henry's inquiry and the Association's reply listing Steve's 8 missions and crew",
+      "source": "379th Bomb Group Association",
+      "source_url": "http://www.379thbga.org/Looking4%201210-1201%20p21.htm"
+    },
+    {
+      "id": "art-379-schweinfurt",
+      "filename": "379th_photos/commons_379th_triangle_k_schweinfurt_1943-08-17.jpg",
+      "title": "REPRESENTATIVE: 379th Bomb Group B-17s ('Triangle K') on the Schweinfurt mission, Aug 17, 1943 — not identified as Steve's aircraft",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:B-17s_during_the_Schweinfurt_mission.jpg"
+    },
+    {
+      "id": "art-379-kimbolton",
+      "filename": "379th_photos/commons_379th_b17g_kimbolton.jpg",
+      "title": "REPRESENTATIVE: 379th BG B-17G at Kimbolton, 1944/45, Triangle K, code WA (524th BS) — later period, different squadron",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:379th_Bomb_Group,_B17_1.jpg"
+    },
+    {
+      "id": "art-379-insignia",
+      "filename": "379th_photos/aam_379th_insignia.webp",
+      "title": "379th Bomb Group insignia (unit patch, not aircraft art), FRE 5122",
+      "source": "American Air Museum, Roger Freeman Collection",
+      "source_url": "https://www.americanairmuseum.com/archive/unit/379th-bomb-group"
+    }
+  ]
+}

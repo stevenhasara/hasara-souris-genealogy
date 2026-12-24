@@ -1,0 +1,884 @@
+{
+  "family_line": "Hasara (paternal line of Steven Lawrence Hasara)",
+  "generated_at": "2026-12-23",
+  "people": [
+    {
+      "id": "john-hasara",
+      "name": "John (Joseph) Hasara",
+      "also_known_as": [
+        "John Haszara",
+        "Joanues John Jacob Haszara (FamilySearch)"
+      ],
+      "gender": "M",
+      "birth_date": "1880-07-25",
+      "birth_place_id": "austria-hungary-unknown",
+      "death_date": "1955-03-25",
+      "death_place_id": "gary-in",
+      "confidence": "confirmed",
+      "notes": "Steve's father. WikiTree gives birthplace 'Czechoslovakia'. Grandchild's 2008 forum post: arrived in Homestead, PA in 1901, married Anna Pohar, had 8 children, moved to Gary, IN in 1920. Reported buried at Oak Hill Cemetery, Gary (not re-verified).",
+      "birth_place_note": "Village not proven. Region lead: eastern Slovakia (Šariš/Zemplín border). Candidate: Úpor, Zemplín county (birthplace of Michael Hasara(s), b. 1884, Lake Co. naturalization index; not linked to John)."
+    },
+    {
+      "id": "anna-pohar",
+      "name": "Anna (Pohar) Hasara",
+      "gender": "F",
+      "birth_date": "1888-02-20",
+      "birth_place_id": "hungary-unknown",
+      "death_date": "1947-03-22",
+      "death_place_id": "gary-in",
+      "confidence": "confirmed",
+      "notes": "Steve's mother. Find a Grave gives birthplace Hungary (then including Slovakia). Reported buried at Oak Hill Cemetery, Gary (not re-verified)."
+    },
+    {
+      "id": "mary-h-suzich",
+      "name": "Mary H. (Hasara) Suzich",
+      "gender": "F",
+      "birth_date": "1904-04-02",
+      "death_date": "1982-02-16",
+      "confidence": "probable",
+      "notes": "Steve's sister (Find a Grave). 1922 Gary directory: 'Suzich Rade (Mary H) h 1646 Massachusetts'."
+    },
+    {
+      "id": "steve-george-hasara",
+      "name": "Stephen George \"Steve\" Hasara",
+      "also_known_as": [
+        "Steve G. Hasara",
+        "Stephen Hasara Sr. (1961 parish book)"
+      ],
+      "gender": "M",
+      "birth_date": "1906-11-28",
+      "birth_place_id": "homestead-pa",
+      "death_date": "2000-01-09",
+      "death_place_id": "bradenton-fl",
+      "burial_place_id": "merrillville-in",
+      "confidence": "confirmed",
+      "occupation": "Crane operator at a Gary steel mill (family knowledge; not found in public records)",
+      "notes": "Paternal grandfather of Steven. US-born (Pennsylvania); childhood in Munhall, PA; family moved to Gary 1920. Feb 1931 directory: r 224 Polk, Gary. 1961 Holy Trinity (Slovak) parish patrons list: 'Mr. and Mrs. Stephen Hasara Sr.'"
+    },
+    {
+      "id": "anna-albertine-hasara",
+      "name": "Anna (Albertine) Hasara",
+      "gender": "F",
+      "birth_date": "1910",
+      "death_date": "1990-12-18",
+      "confidence": "probable",
+      "notes": "Steve's sister, b. 3 Oct 1910; married name Mears (Find a Grave). The 2008 forum poster, son/daughter of Anna b. 1910, signed as 'Wirtes'."
+    },
+    {
+      "id": "agnes-hasara-steffus",
+      "name": "Agnes Frances (Hasara) Steffus",
+      "gender": "F",
+      "birth_date": "1913",
+      "death_date": "1969",
+      "confidence": "probable",
+      "notes": "Steve's sister (Find a Grave)."
+    },
+    {
+      "id": "margaret-hasara-skolak",
+      "name": "Margaret Martina \"Nan\" (Hasara) Skolak",
+      "gender": "F",
+      "birth_date": "1915-12-18",
+      "birth_place_id": "homestead-pa",
+      "death_date": "1993-05-01",
+      "confidence": "probable",
+      "notes": "Steve's sister (Find a Grave)."
+    },
+    {
+      "id": "mary-lukacs",
+      "name": "Mary Marcella (Lukacs) Hasara",
+      "gender": "F",
+      "birth_date": "1911-04-06",
+      "birth_place_id": "youngstown-twp-oh",
+      "death_date": "1984-03-09",
+      "death_place_id": "merrillville-in",
+      "confidence": "confirmed",
+      "notes": "Paternal grandmother. Married Steve 23 Oct 1929 in Gary. Parents unknown."
+    },
+    {
+      "id": "marianne-hasara",
+      "name": "Marianne Margaret Hasara",
+      "also_known_as": [
+        "Marianne Gillespie",
+        "Lee Taylor",
+        "Marianne Hasara"
+      ],
+      "gender": "F",
+      "birth_date": "1931-05-21",
+      "birth_place_id": "gary-in",
+      "death_date": "2004-08-17",
+      "confidence": "confirmed",
+      "notes": "Eldest child and only daughter of Steve & Mary; Lawrence's oldest sister, CONFIRMED by Steven (23 Dec 2026). SS Applications & Claims index names parents Steven G (Hasara) and Mary Lukacs. Stephen's 2010 obituary mentions 'one sister' who died before him."
+    },
+    {
+      "id": "stephen-harold-hasara",
+      "name": "Stephen Harold \"Steve\" Hasara",
+      "gender": "M",
+      "birth_date": "1936-02-12",
+      "birth_place_id": "gary-in",
+      "death_date": "2010-11-16",
+      "death_place_id": "texas-alvin-pearland",
+      "confidence": "confirmed",
+      "notes": "Bishop Noll 1954 (Holy Trinity parish); Purdue EE; NASA/Lockheed work; wife Mary Lou (Fisk).",
+      "relation_to_steve": "son of Stephen George 'Steve' Hasara and Mary Marcella (Lukacs) Hasara"
+    },
+    {
+      "id": "ronald-robert-hasara",
+      "name": "Ronald Robert \"Ron\" Hasara",
+      "gender": "M",
+      "birth_date": "1938-06-29",
+      "birth_place_id": "gary-in",
+      "death_date": "1983-04-11",
+      "confidence": "confirmed",
+      "notes": "Bishop Noll 1956 (Holy Trinity parish). 1969–70 Gary directory: 5940 McKinley, Gary. Widow Marian J. Hasara (d. 2026).",
+      "relation_to_steve": "son of Stephen George 'Steve' Hasara and Mary Marcella (Lukacs) Hasara"
+    },
+    {
+      "id": "gerald-hasara",
+      "name": "Gerald W. Hasara",
+      "gender": "M",
+      "birth_date": "1944-05",
+      "birth_place_id": "gary-in",
+      "death_date": "2007-07",
+      "confidence": "probable",
+      "notes": "Bishop Noll 1960 lists a Gerald Hasara. Not the same as Gerald Lawrence Hasara (1939–2014) of Mahanoy City, PA.",
+      "relation_to_steve": "son of Stephen George 'Steve' Hasara and Mary Marcella (Lukacs) Hasara"
+    },
+    {
+      "id": "anthony-hasara",
+      "name": "Anthony \"Tony\" Hasara",
+      "gender": "M",
+      "confidence": "confirmed",
+      "notes": "Named as a surviving brother in Stephen's 2010 obituary. Bishop Noll 1965 senior list includes 'Anthony Hasara' (probably him).",
+      "relation_to_steve": "son of Stephen George 'Steve' Hasara and Mary Marcella (Lukacs) Hasara"
+    },
+    {
+      "id": "lawrence-hasara",
+      "name": "Lawrence C. \"Larry\" Hasara",
+      "gender": "M",
+      "confidence": "confirmed",
+      "notes": "Steven's father. 2010 obituary: 'Larry Hasara, and wife Celeste (Kristen, Trisha and Steven)'.",
+      "relation_to_steve": "son of Stephen George 'Steve' Hasara and Mary Marcella (Lukacs) Hasara"
+    },
+    {
+      "id": "thomas-hasara",
+      "name": "Thomas \"Tom\" Hasara",
+      "gender": "M",
+      "confidence": "confirmed",
+      "notes": "2010 obituary: 'Tom Hasara, and wife Elaine'.",
+      "relation_to_steve": "son of Stephen George 'Steve' Hasara and Mary Marcella (Lukacs) Hasara"
+    },
+    {
+      "id": "celeste-hasara",
+      "name": "Celeste (Hasara)",
+      "gender": "F",
+      "confidence": "confirmed",
+      "notes": "Wife of Lawrence; Steven's mother. Maiden name Souris per family."
+    },
+    {
+      "id": "steven-lawrence-hasara",
+      "name": "Steven Lawrence Hasara",
+      "gender": "M",
+      "confidence": "confirmed",
+      "notes": "The user."
+    },
+    {
+      "id": "michael-hasara-1884",
+      "name": "Michael (Mike) Hasara(s)",
+      "gender": "M",
+      "birth_date": "1884-09-24",
+      "birth_place_id": "upor-zemplin-slovakia",
+      "confidence": "lead",
+      "notes": "Lake County naturalization index cards (East Chicago, IN): 'HASARAS, MICHAEL', 524-142nd St, naturalized 10 Nov 1925; 'Hasara, Mike', 523 Emlyn Place. Relationship to John Hasara unknown; NOT linked."
+    }
+  ],
+  "relationships": [
+    {
+      "type": "spouse",
+      "from": "john-hasara",
+      "to": "anna-pohar",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "john-hasara",
+      "to": "steve-george-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "anna-pohar",
+      "to": "steve-george-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "john-hasara",
+      "to": "mary-h-suzich",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "anna-pohar",
+      "to": "mary-h-suzich",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "john-hasara",
+      "to": "anna-albertine-hasara",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "anna-pohar",
+      "to": "anna-albertine-hasara",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "john-hasara",
+      "to": "agnes-hasara-steffus",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "anna-pohar",
+      "to": "agnes-hasara-steffus",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "john-hasara",
+      "to": "margaret-hasara-skolak",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "anna-pohar",
+      "to": "margaret-hasara-skolak",
+      "confidence": "probable"
+    },
+    {
+      "type": "spouse",
+      "from": "steve-george-hasara",
+      "to": "mary-lukacs",
+      "date": "1929-10-23",
+      "place_id": "gary-in",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-george-hasara",
+      "to": "marianne-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "mary-lukacs",
+      "to": "marianne-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-george-hasara",
+      "to": "stephen-harold-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "mary-lukacs",
+      "to": "stephen-harold-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-george-hasara",
+      "to": "ronald-robert-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "mary-lukacs",
+      "to": "ronald-robert-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-george-hasara",
+      "to": "gerald-hasara",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "mary-lukacs",
+      "to": "gerald-hasara",
+      "confidence": "probable"
+    },
+    {
+      "type": "parent",
+      "from": "steve-george-hasara",
+      "to": "anthony-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "mary-lukacs",
+      "to": "anthony-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-george-hasara",
+      "to": "lawrence-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "mary-lukacs",
+      "to": "lawrence-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "steve-george-hasara",
+      "to": "thomas-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "mary-lukacs",
+      "to": "thomas-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "spouse",
+      "from": "lawrence-hasara",
+      "to": "celeste-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "lawrence-hasara",
+      "to": "steven-lawrence-hasara",
+      "confidence": "confirmed"
+    },
+    {
+      "type": "parent",
+      "from": "celeste-hasara",
+      "to": "steven-lawrence-hasara",
+      "confidence": "confirmed"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-john-arrival",
+      "date": "1901",
+      "title": "John Haszara arrives and settles in Homestead, PA (grandchild's account)",
+      "people": [
+        "john-hasara"
+      ],
+      "place_id": "homestead-pa",
+      "category": "immigration",
+      "confidence": "probable",
+      "source_ids": [
+        "src-radixforum"
+      ]
+    },
+    {
+      "id": "evt-steve-birth",
+      "date": "1906-11-28",
+      "title": "Birth of Steve George Hasara",
+      "people": [
+        "steve-george-hasara"
+      ],
+      "place_id": "homestead-pa",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-fag-steve",
+        "src-wt-steve"
+      ]
+    },
+    {
+      "id": "evt-move-gary",
+      "date": "1920",
+      "title": "John & Anna's family moves to Gary, IN (grandchild's account)",
+      "people": [
+        "john-hasara",
+        "anna-pohar",
+        "steve-george-hasara"
+      ],
+      "place_id": "gary-in",
+      "category": "residence",
+      "confidence": "probable",
+      "source_ids": [
+        "src-radixforum"
+      ]
+    },
+    {
+      "id": "evt-marriage",
+      "date": "1929-10-23",
+      "title": "Marriage of Steve Hasara and Mary Marcella Lukacs",
+      "people": [
+        "steve-george-hasara",
+        "mary-lukacs"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-wt-steve",
+        "src-wt-mary"
+      ]
+    },
+    {
+      "id": "evt-224-polk",
+      "date": "1931-02",
+      "title": "Directory listing: 'Hasara Steve r 224 Polk'",
+      "people": [
+        "steve-george-hasara"
+      ],
+      "place_id": "gary-224-polk",
+      "category": "residence",
+      "confidence": "probable",
+      "source_ids": [
+        "src-dir-1931"
+      ]
+    },
+    {
+      "id": "evt-marianne-birth",
+      "date": "1931-05-21",
+      "title": "Birth of daughter Marianne Margaret",
+      "people": [
+        "marianne-hasara"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "probable",
+      "source_ids": [
+        "src-sbn"
+      ]
+    },
+    {
+      "id": "evt-stephen-birth",
+      "date": "1936-02-12",
+      "title": "Birth of Stephen Harold",
+      "people": [
+        "stephen-harold-hasara"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-obit-stephen"
+      ]
+    },
+    {
+      "id": "evt-ronald-birth",
+      "date": "1938-06-29",
+      "title": "Birth of Ronald Robert",
+      "people": [
+        "ronald-robert-hasara"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-sbn"
+      ]
+    },
+    {
+      "id": "evt-gerald-birth",
+      "date": "1944-05",
+      "title": "Birth of Gerald W",
+      "people": [
+        "gerald-hasara"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "probable"
+    },
+    {
+      "id": "evt-anna-death",
+      "date": "1947-03-22",
+      "title": "Death of Anna (Pohar) Hasara",
+      "people": [
+        "anna-pohar"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-fag-anna"
+      ]
+    },
+    {
+      "id": "evt-john-death",
+      "date": "1955-03-25",
+      "title": "Death of John Hasara",
+      "people": [
+        "john-hasara"
+      ],
+      "place_id": "gary-in",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-wt-john"
+      ]
+    },
+    {
+      "id": "evt-parish-patrons",
+      "date": "1961",
+      "title": "'Mr. and Mrs. Stephen Hasara Sr.' listed as Holy Trinity (Slovak) parish patrons",
+      "people": [
+        "steve-george-hasara",
+        "mary-lukacs"
+      ],
+      "place_id": "holy-trinity-gary",
+      "category": "community",
+      "confidence": "probable",
+      "source_ids": [
+        "src-holy-trinity"
+      ]
+    },
+    {
+      "id": "evt-mary-death",
+      "date": "1984-03-09",
+      "title": "Death of Mary (Lukacs) Hasara",
+      "people": [
+        "mary-lukacs"
+      ],
+      "place_id": "merrillville-in",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-wt-mary"
+      ]
+    },
+    {
+      "id": "evt-steve-death",
+      "date": "2000-01-09",
+      "title": "Death of Steve George Hasara",
+      "people": [
+        "steve-george-hasara"
+      ],
+      "place_id": "bradenton-fl",
+      "category": "vital",
+      "confidence": "confirmed",
+      "source_ids": [
+        "src-wt-steve",
+        "src-sbn"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "austria-hungary-unknown",
+      "name": "Austria-Hungary (village unknown; probably eastern Slovakia)",
+      "lat": 49,
+      "lng": 21.3,
+      "notes": "WikiTree: 'Czechoslovakia'. Coordinates are of the Lopuchov/Šariš area where the Haszara surname is documented; NOT confirmed as John's birthplace."
+    },
+    {
+      "id": "hungary-unknown",
+      "name": "Hungary (Kingdom of Hungary, Austria-Hungary; place unknown)",
+      "lat": 48.7,
+      "lng": 21.2,
+      "notes": "Find a Grave birthplace for Anna Pohar."
+    },
+    {
+      "id": "homestead-pa",
+      "name": "Homestead, Allegheny County, Pennsylvania, USA",
+      "lat": 40.4059,
+      "lng": -79.9117
+    },
+    {
+      "id": "munhall-pa",
+      "name": "Munhall, Allegheny County, Pennsylvania, USA",
+      "lat": 40.3923,
+      "lng": -79.9,
+      "notes": "Steve's childhood residence (FamilySearch)."
+    },
+    {
+      "id": "youngstown-twp-oh",
+      "name": "Youngstown Township, Trumbull County, Ohio, USA",
+      "lat": 41.0998,
+      "lng": -80.6495
+    },
+    {
+      "id": "gary-in",
+      "name": "Gary, Lake County, Indiana, USA",
+      "lat": 41.5934,
+      "lng": -87.3464
+    },
+    {
+      "id": "gary-224-polk",
+      "name": "224 Polk St, Gary, Indiana",
+      "lat": 41.601,
+      "lng": -87.337,
+      "notes": "Approximate."
+    },
+    {
+      "id": "holy-trinity-gary",
+      "name": "Holy Trinity (Slovak) Church, Madison St & 12th Ave, Gary, Indiana",
+      "lat": 41.583,
+      "lng": -87.355,
+      "notes": "Approximate."
+    },
+    {
+      "id": "merrillville-in",
+      "name": "Merrillville, Lake County, Indiana, USA",
+      "lat": 41.4828,
+      "lng": -87.3328,
+      "notes": "Steve's burial place (cemetery not captured)."
+    },
+    {
+      "id": "bradenton-fl",
+      "name": "Bradenton, Manatee County, Florida, USA",
+      "lat": 27.4989,
+      "lng": -82.5748
+    },
+    {
+      "id": "texas-alvin-pearland",
+      "name": "Alvin / Pearland, Brazoria County, Texas, USA",
+      "lat": 29.42,
+      "lng": -95.24
+    },
+    {
+      "id": "upor-zemplin-slovakia",
+      "name": "Úpor (Upor), Zemplín county, Kingdom of Hungary; now part of Zemplínska Nová Ves, Trebišov district, Slovakia",
+      "lat": 48.579,
+      "lng": 21.766,
+      "notes": "Birthplace given on Lake County naturalization index cards for Michael Hasara(s), b. 24 Sep 1884 ('Upor, Czecho Slovakia' / 'Zemphinski, Austria'). 1715 census transcription lists Petrus Haszara. Candidate home area for John Hasara; NOT proven."
+    },
+    {
+      "id": "pusovce-slovakia",
+      "name": "Pušovce, Prešov district, Slovakia (Šariš)",
+      "lat": 49.083,
+      "lng": 21.383,
+      "notes": "Hasara/Haszara surname present in 2005 list; context only."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-fag-steve",
+      "title": "Find a Grave: Steve George Hasara (1906–2000), #194790041",
+      "url": "https://www.findagrave.com/memorial/194790041/steve_george-hasara"
+    },
+    {
+      "id": "src-fs-steve",
+      "title": "FamilySearch ancestor page: Steve George Hasara",
+      "url": "https://ancestors.familysearch.org/en/273M-3MG/steve-george-hasara-1906-2000"
+    },
+    {
+      "id": "src-fag-anna",
+      "title": "Find a Grave: Anna Pohar Hasara (1888–1947), #140748500",
+      "url": "https://www.findagrave.com/memorial/140748500/anna-hasara"
+    },
+    {
+      "id": "src-wt-steve",
+      "title": "WikiTree: Stephen George Hasara (1906–2000)",
+      "url": "https://www.wikitree.com/wiki/Hasara-3"
+    },
+    {
+      "id": "src-wt-mary",
+      "title": "WikiTree: Mary Marcella (Lukacs) Hasara (1911–1984)",
+      "url": "https://www.wikitree.com/wiki/Lukacs-352"
+    },
+    {
+      "id": "src-wt-john",
+      "title": "WikiTree: John Joseph Hasara (1880–1955)",
+      "url": "https://www.wikitree.com/wiki/Hasara-4"
+    },
+    {
+      "id": "src-sbn",
+      "title": "SortedByName: Hasara Family History (SS index transcriptions)",
+      "url": "https://sortedbyname.com/letter_h/hasara/index_4.html"
+    },
+    {
+      "id": "src-dir-1931",
+      "title": "Gary Directory, February 1931",
+      "url": "https://archive.org/details/gary-directory-february-1931-images"
+    },
+    {
+      "id": "src-obit-stephen",
+      "title": "Obituary: Mr. Steve Hasara (1936–2010), South Park Funeral Home",
+      "url": "https://www.southparkfunerals.com/obituaries/steve-hasara/obituary"
+    },
+    {
+      "id": "src-bn-1954",
+      "title": "1954 Bishop Noll Institute Yearbook",
+      "url": "https://archive.org/details/classmates-yearbook-55960-1954-bishop-noll-institute"
+    },
+    {
+      "id": "src-bn-1956",
+      "title": "1956 Bishop Noll Institute Yearbook",
+      "url": "https://archive.org/details/classmates-yearbook-34250-1956-bishop-noll-institute"
+    },
+    {
+      "id": "src-bn-1965",
+      "title": "1965 Bishop Noll Institute Yearbook",
+      "url": "https://archive.org/details/classmates-yearbook-34388-1965-bishop-noll-institute"
+    },
+    {
+      "id": "src-radixforum",
+      "title": "RadixForum Lopuchov/Haszara thread, posts by Joe Wirtes (2006, 2008)",
+      "url": "https://www.radixforum.com/places/lopuchov/surnames/haszara"
+    },
+    {
+      "id": "src-holy-trinity",
+      "title": "The Story of Holy Trinity Parish: 50 Golden Years (1961), p. 226",
+      "url": "https://archive.org/details/the-storyof-holy-trinity-parish-50-golden-years-images"
+    },
+    {
+      "id": "src-fag-skolak",
+      "title": "Find a Grave: Margaret Martina 'Nan' Hasara Skolak",
+      "url": "https://www.findagrave.com/memorial/156210209/margaret_martina-skolak"
+    },
+    {
+      "id": "src-nat-michael-hasaras",
+      "title": "Lake County naturalization index card, Michael Hasaras, b. 1884, Upor, Czecho Slovakia",
+      "url": "https://fromthepage.com/display/display_page?page_id=705185"
+    },
+    {
+      "id": "src-nat-mike-hasara",
+      "title": "Lake County naturalization index card, Mike Hasara, b. 1884, Zemphinski, Austria",
+      "url": "https://www.fromthepage.com/indianaarchives/lake-county-naturalization-records/lake-index-2-last-names-har-hoy/display/795304"
+    },
+    {
+      "id": "src-cisarik-upor",
+      "title": "cisarik.com, Úpor (Zemplín) village page, 1715 census surnames incl. Petrus Haszara",
+      "url": "https://www.cisarik.com/0_Upor_Trebisov_KI_Zemplen_Zemplin.html"
+    },
+    {
+      "id": "src-gencom-hasara",
+      "title": "Genealogy.com forum, Origin of surname 'Hasara' (2002 list of Slovak localities)",
+      "url": "https://www.genealogy.com/forum/regional/countries/topics/slovak/4101/"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "art-dir-1931-crop",
+      "filename": "artifacts/gary_directories/gary_directory_feb1931_hasara_crop.png",
+      "title": "Gary telephone directory Feb 1931: 'Hasara Steve r 224 Polk'",
+      "source_ids": [
+        "src-dir-1931"
+      ]
+    },
+    {
+      "id": "art-dir-1931-page",
+      "filename": "artifacts/gary_directories/gary_directory_feb1931_page-24.png",
+      "title": "Gary telephone directory Feb 1931, full page",
+      "source_ids": [
+        "src-dir-1931"
+      ]
+    },
+    {
+      "id": "art-parish",
+      "filename": "artifacts/parish/holy_trinity_parish_1961_p226_parish_patrons_stephen_hasara_sr.png",
+      "title": "Holy Trinity Parish jubilee book 1961, p. 226, Parish Patrons",
+      "source_ids": [
+        "src-holy-trinity"
+      ]
+    },
+    {
+      "id": "art-parish-crop",
+      "filename": "artifacts/parish/holy_trinity_parish_1961_p226_stephen_hasara_sr_crop.png",
+      "title": "'Mr. and Mrs. Stephen Hasara Sr.' (crop)",
+      "source_ids": [
+        "src-holy-trinity"
+      ]
+    },
+    {
+      "id": "art-bn1954-steve",
+      "filename": "artifacts/yearbooks/bishop_noll_1954_printed31_steve_hasara-033.png",
+      "title": "Bishop Noll 1954 p. 31: Steve Hasara, Holy Trinity, Gary",
+      "source_ids": [
+        "src-bn-1954"
+      ]
+    },
+    {
+      "id": "art-bn1954-ron",
+      "filename": "artifacts/yearbooks/bishop_noll_1954_printed58_ronald_hasara-060.png",
+      "title": "Bishop Noll 1954: Ronald Hasara (underclass list)",
+      "source_ids": [
+        "src-bn-1954"
+      ]
+    },
+    {
+      "id": "art-bn1956-ron",
+      "filename": "artifacts/yearbooks/bishop_noll_1956_printed39_ron_hasara-042.png",
+      "title": "Bishop Noll 1956 p. 39: Ron Hasara, Holy Trinity, Gary",
+      "source_ids": [
+        "src-bn-1956"
+      ]
+    },
+    {
+      "id": "art-bn1965-anthony",
+      "filename": "artifacts/yearbooks/bishop_noll_1965_printed128_anthony_hasara-144.png",
+      "title": "Bishop Noll 1965 p. 128: Anthony Hasara",
+      "source_ids": [
+        "src-bn-1965"
+      ]
+    },
+    {
+      "id": "art-lw1961-marylou",
+      "filename": "artifacts/yearbooks/lew_wallace_1961_p107_marylou-107.png",
+      "title": "Lew Wallace HS 1961: Mary Lou Hasara (unlinked)"
+    },
+    {
+      "id": "art-nat-hasaras",
+      "filename": "artifacts/slovakia/lake_county_naturalization_index_michael_hasaras_upor_czecho_slovakia.jpg",
+      "title": "Naturalization index card: Michael Hasaras, 'Upor, Czecho Slovakia'",
+      "source_ids": [
+        "src-nat-michael-hasaras"
+      ]
+    },
+    {
+      "id": "art-nat-hasara-mike",
+      "filename": "artifacts/slovakia/lake_county_naturalization_index_mike_hasara_zemplinski_austria.jpg",
+      "title": "Naturalization index card: Mike Hasara, 'Zemphinski, Austria'",
+      "source_ids": [
+        "src-nat-mike-hasara"
+      ]
+    },
+    {
+      "id": "art-cisarik-upor",
+      "filename": "artifacts/slovakia/cisarik_upor_zemplen_page_1715_census_petrus_haszara.png",
+      "title": "cisarik.com Úpor page",
+      "source_ids": [
+        "src-cisarik-upor"
+      ]
+    },
+    {
+      "id": "art-cisarik-upor-crop",
+      "filename": "artifacts/slovakia/cisarik_upor_1715_census_crop.png",
+      "title": "Úpor 1715 census surnames incl. Petrus Haszara (crop)",
+      "source_ids": [
+        "src-cisarik-upor"
+      ]
+    }
+  ],
+  "unlinked_leads": [
+    {
+      "name": "Mary Hasara (1925-05-22 – 1941-12-19), buried Merrillville",
+      "note": "Born before Steve & Mary's 1929 marriage; relationship unknown."
+    },
+    {
+      "name": "'Hassara Steve, r 1713 Jackson (Mary)', Gary directory 1918–19; '1713 Hasara Andrew', 1922",
+      "note": "Adult Steve; possibly a relative."
+    },
+    {
+      "name": "'Hasara Andy r 1208 W 13th av', Gary directories 1941–42; Albert & Jos L Hasara, 1960s directories",
+      "note": "Possibly another Gary Hasara household or children of John & Anna."
+    },
+    {
+      "name": "Mike Hasara, b. 24 Sep 1884, 'Zemphinski, Austria', East Chicago (Lake Co. naturalization index)",
+      "note": "Context for origin only."
+    },
+    {
+      "name": "MyHeritage: John Hasara c.1880–1955 had 5 siblings incl. Istvan Steve Haszara and Anna Gabor (Haszara)",
+      "note": "Search excerpt only."
+    }
+  ]
+}

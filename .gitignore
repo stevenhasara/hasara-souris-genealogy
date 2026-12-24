@@ -1,0 +1,9 @@
+node_modules/
+dist/
+hasara-souris-handoff.zip
+reference_video/
+/artifacts/
+neon-agent.log
+run-neon-agent.ps1
+vite-server.log
+

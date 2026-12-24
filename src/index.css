@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CRITICAL NON-NEGOTIABLE: Never lock html/body with overflow: hidden or height: 100vh!
+   Smooth native vertical scrolling on every view, desktop and mobile. */
+html {
+  scroll-behavior: smooth;
+  background-color: #FAF6EE;
+  color: #1F1C18;
+  overflow-x: clip;
+  overflow-y: auto;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background-color: #FAF6EE;
+  color: #1F1C18;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Subtle paper grain backdrop for heirloom warmth */
+.archival-paper {
+  background-color: #FAF6EE;
+  background-image:
+    radial-gradient(rgba(102, 94, 82, 0.04) 1px, transparent 0),
+    radial-gradient(rgba(184, 93, 59, 0.025) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+/* Editorial drop cap for Summary book view */
+.drop-cap::first-letter {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  float: left;
+  font-size: 4.1rem;
+  line-height: 0.78;
+  padding-top: 0.25rem;
+  padding-right: 0.55rem;
+  padding-bottom: 0.1rem;
+  font-weight: 600;
+  color: #2B5B6C;
+}
+
+.drop-cap-souris::first-letter {
+  color: #26467A;
+}
+
+.drop-cap-pow::first-letter {
+  color: #9E2A2B;
+}
+
+/* Leaflet archival map styling */
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif !important;
+  background: #EFE9DC !important;
+  z-index: 1;
+}
+
+.leaflet-tile-pane {
+  filter: sepia(0.16) contrast(0.98) brightness(1.01);
+}
+
+.archival-marker-wrap {
+  background: transparent;
+  border: none;
+}
+
+.archival-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: #FFFDF9;
+  border: 2px solid #FFFDF9;
+  box-shadow: 0 3px 10px rgba(31, 28, 24, 0.28);
+  transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+  cursor: pointer;
+}
+
+.archival-marker:hover {
+  transform: scale(1.16);
+  box-shadow: 0 5px 16px rgba(31, 28, 24, 0.36);
+}
+
+.archival-marker.is-selected {
+  width: 36px;
+  height: 36px;
+  font-size: 12px;
+  background-color: #B85D3B !important;
+  border-width: 2.5px;
+  box-shadow: 0 0 0 5px rgba(184, 93, 59, 0.22), 0 6px 18px rgba(31, 28, 24, 0.35);
+}
+
+.archival-tooltip {
+  background: rgba(255, 253, 249, 0.96) !important;
+  border: 1px solid #E2D9C8 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 16px rgba(31, 28, 24, 0.12) !important;
+  color: #1F1C18 !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-size: 12px !important;
+  padding: 5px 9px !important;
+}
+
+.archival-tooltip::before {
+  border-top-color: #E2D9C8 !important;
+}
+
+/* Custom subtle scrollbars for drawers & sidebars */
+.archival-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.archival-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.archival-scroll::-webkit-scrollbar-thumb {
+  background: rgba(102, 94, 82, 0.25);
+  border-radius: 999px;
+}
+.archival-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(102, 94, 82, 0.45);
+}
+
+/* Print / Export monograph styling */
+@media print {
+  @page {
+    margin: 0.75in;
+    size: letter;
+  }
+
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    overflow: visible !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-full-width {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-break-before {
+    break-before: page;
+    page-break-before: always;
+  }
+}
