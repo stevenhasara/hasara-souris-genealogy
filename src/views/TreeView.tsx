@@ -1130,7 +1130,7 @@ export const TreeView: React.FC<TreeViewProps> = ({ selectedPersonId, onSelectPe
           {/* Open Greek Research Lead for Souris Line */}
           <button
             type="button"
-            onClick={() => onSelectPerson('peter-souris')}
+            onClick={() => onSelectPerson('peter-e-souris')}
             className="mt-5 flex items-start gap-2.5 rounded-2xl border border-dashed border-souris/50 bg-[#E6ECF5]/60 p-3.5 text-left transition-colors hover:bg-[#E6ECF5]"
           >
             <Info className="mt-0.5 h-4 w-4 shrink-0 text-souris" />
