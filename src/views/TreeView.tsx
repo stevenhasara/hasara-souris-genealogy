@@ -1051,6 +1051,21 @@ export const TreeView: React.FC<TreeViewProps> = ({ selectedPersonId, onSelectPe
               );
             })}
           </div>
+
+          {/* Unverified Hasara Paternal Lead */}
+          <button
+            type="button"
+            onClick={() => onSelectPerson('janos-haszara-1856')}
+            className="mt-4 flex w-full items-start gap-2.5 rounded-2xl border border-dashed border-amber-500/80 bg-amber-50/80 p-3.5 text-left transition-colors hover:bg-amber-100/70"
+          >
+            <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
+            <div className="text-xs text-amber-950">
+              <div className="font-semibold">Unverified Hasara Lead · Tulčík, Slovakia (Ring 3)</div>
+              <p className="mt-0.5 leading-snug text-amber-900/90">
+                János Haszara (b. 1856) &amp; Mária Fedor (b. 1859) appear on FamilySearch Tree 273M-TRN as John George Hasara&apos;s parents; awaiting raw 1880 Tulčík baptism film check.
+              </p>
+            </div>
+          </button>
         </div>
 
         {/* The 3 Souris Children */}
@@ -1112,17 +1127,17 @@ export const TreeView: React.FC<TreeViewProps> = ({ selectedPersonId, onSelectPe
             </div>
           </div>
 
-          {/* Unverified Lead Reminder Card */}
+          {/* Open Greek Research Lead for Souris Line */}
           <button
             type="button"
-            onClick={() => onSelectPerson('janos-haszara-1856')}
-            className="mt-5 flex items-start gap-2.5 rounded-2xl border border-dashed border-amber-500/80 bg-amber-50/80 p-3.5 text-left transition-colors hover:bg-amber-100/70"
+            onClick={() => onSelectPerson('peter-souris')}
+            className="mt-5 flex items-start gap-2.5 rounded-2xl border border-dashed border-souris/50 bg-[#E6ECF5]/60 p-3.5 text-left transition-colors hover:bg-[#E6ECF5]"
           >
-            <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
-            <div className="text-xs text-amber-950">
-              <div className="font-semibold">Unverified Tulčík Lead (Ring 3)</div>
-              <p className="mt-0.5 leading-snug text-amber-900/90">
-                János Haszara (b. 1856) &amp; Mária Fedor (b. 1859) appear on Tree 273M-TRN; awaiting raw 1880 baptism film check.
+            <Info className="mt-0.5 h-4 w-4 shrink-0 text-souris" />
+            <div className="text-xs text-ink">
+              <div className="font-semibold text-souris">Open Greek Lead · Kythira, Greece</div>
+              <p className="mt-0.5 leading-snug text-sepia">
+                Peter E. Souris&apos;s 1918 &amp; 1942 draft cards list &ldquo;Cythira, Greece&rdquo;; awaiting 1944 Hammond naturalization packet to confirm exact village.
               </p>
             </div>
           </button>
